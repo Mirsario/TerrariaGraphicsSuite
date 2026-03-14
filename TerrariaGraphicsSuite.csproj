@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <Import Project="..\tModLoader.targets" />
+
+    <PropertyGroup>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <!-- Fix 'processor architecture mismatch' warnings. -->
+        <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+        <!-- All warnings are errors. -->
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+        <!-- Disable pointless warnings. -->
+        <NoWarn></NoWarn>
+    </PropertyGroup>
+
+</Project>
